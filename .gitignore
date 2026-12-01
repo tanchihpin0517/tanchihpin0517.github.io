@@ -18,3 +18,10 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# macOS
+.DS_Store
+
+# local tools (isolated Ruby) and bundled gems
+.tools/
+vendor/

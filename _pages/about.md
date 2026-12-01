@@ -9,9 +9,11 @@ redirect_from:
 
 # About Me
 
-I am a Ph.D. student, advised by <a href='https://affige.github.io/'>Yi-Hsuan Yang</a>, in the Graduate Institute of Communication Engineering at <a href='https://www.ntu.edu.tw/'>National Taiwan University</a>.
-I am also a research assistant at the <a href='https://www.iis.sinica.edu.tw/en/index.html'>Institute of Information Science, Academia Sinica</a>, working with <a href='https://www.linkedin.com/in/li-su-a38a8a78/'>Li Su</a>, and a research collaborator at <a href='https://moises.ai/'>Moises.AI</a>, working with <a href='https://www.linkedin.com/in/filip-korzeniowski/'>Filip Korzeniowski</a>.
+I am a Ph.D. student, advised by <a href='https://affige.github.io/'>Yi-Hsuan Yang</a>, in the Graduate Institute of Communication Engineering at <a href='https://www.ntu.edu.tw/'>National Taiwan University</a>, and work closely with <a href='https://www.linkedin.com/in/li-su-a38a8a78/'>Li Su</a>.
+I am also a research collaborator at <a href='https://moises.ai/'>Moises.AI</a>, working with <a href='https://www.linkedin.com/in/filip-korzeniowski/'>Filip Korzeniowski</a>, and mentor a live jamming project in collaboration with the <a href='https://www.iii.org.tw/en/'>Institute for Information Industry (III)</a>.
 My research interests are music generative AI for music adaptation (arrangement, style transfer, cover song generation) and generation (accompaniment, jamming).
+
+My research aims to build AI systems that empower musicians, assisting them with arrangement, creative ideation, and performance.
 
 ## Recent News
 
