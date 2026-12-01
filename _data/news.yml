@@ -5,6 +5,24 @@
 #     description: "Your news item description (supports **bold** markdown)"
 #     link: "optional url" (can be omitted if no link)
 
+- date: "Oct. 2026"
+  description: "Our preprint \"Piano2Pop: Expanding Piano Demos into Pop Productions Without Aligned Supervision\" led by Yun-Chen Cheng is now on arXiv! ([Paper](https://arxiv.org/abs/2610.31510), [Demo](https://hhhhaura.github.io/piano2pop/))"
+
+- date: "Sep. 2026"
+  description: "Joined **Moises.AI** as a research collaborator, working on drum accompaniment generation."
+
+- date: "Jul. 2026"
+  description: "Our paper \"MPEcho: A Melody and Phoneme-Aware Generative Framework for Controllable Cover Song Generation\" led by Wei-Jaw Lee has been accepted to **ISMIR 2026**! ([Paper](https://arxiv.org/abs/2607.26698), [Demo](https://lonian6.github.io/MPEcho.github.io/))"
+
+- date: "Jul. 2026"
+  description: "Started mentoring a live jamming project in collaboration with the **Institute for Information Industry (III)**."
+
+- date: "May 2026"
+  description: "Our team won **3rd place (Efficiency Track)** in the **ICME 2026 Grand Challenge on Academic Text-to-Music Generation** with \"Making the Most of Limited Data: Score-Aware Training for Text-to-Music Generation\"! ([Paper](https://arxiv.org/abs/2606.07387))"
+
+- date: "Jan. 2026"
+  description: "Our paper \"Time-Shifted Token Scheduling for Symbolic Music Generation\" led by Ting-Kang Wang has been accepted to **ICASSP 2026**! ([Paper](https://arxiv.org/abs/2509.23749))"
+
 - date: "Oct. 2025"
   description: "Our paper \"Segment-Factorized Full-Song Generation on Symbolic Piano Music\" led by Ping-Yi Chen, has been accepted to **NeurIPS 2025 Workshop on AI for Music**!"
 
@@ -12,7 +30,7 @@
 #   description: "Our paper \"LargeSHS: A large-scale dataset of music adaptation\" has been accepted to **ISMIR 2025 Late Breaking Demo**! ([Paper](https://ismir2025program.ismir.net/lbd_450.html),[Demo](https://github.com/tanchihpin0517/LargeSHS))"
 
 - date: "Nov. 2024"
-  description: "Our paper \"PiCoGen2: Piano cover generation with transfer learning approach and weakly\" has been accepted to **ISMIR 2025**! ([Paper](https://arxiv.org/abs/2408.01551),[Demo](https://tanchihpin0517.github.io/PiCoGen/picogen2.html))"
+  description: "Our paper \"PiCoGen2: Piano Cover Generation with Transfer Learning Approach and Weakly Aligned Data\" has been accepted to **ISMIR 2024**! ([Paper](https://arxiv.org/abs/2408.01551), [Demo](https://tanchihpin0517.github.io/PiCoGen/picogen2.html))"
   
 # - date: "September 2025"
 #   description: "Joined Institute of Information Science, Academia Sinica as a research assistant"

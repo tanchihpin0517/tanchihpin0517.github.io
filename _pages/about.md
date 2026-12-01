@@ -9,9 +9,9 @@ redirect_from:
 
 # About Me
 
-I am a Ph.D. student, advised by <a href='https://affige.github.io/'>Yi-Hsuan Yang</a>, in the Graduate Institute of Communication Engineering at <a href='https://www.ntu.edu.tw/'>National Taiwan University</a>, and also a research assistant at <a href='https://www.iis.sinica.edu.tw/en/index.html'>Institute of Information Science
-Academia Sinica</a>.
-My research interests are Music Information Retrieval/Research (MIR) related topics, including music generation, music analysis, and deep learning applications on music.
+I am a Ph.D. student, advised by <a href='https://affige.github.io/'>Yi-Hsuan Yang</a>, in the Graduate Institute of Communication Engineering at <a href='https://www.ntu.edu.tw/'>National Taiwan University</a>.
+I am also a research assistant at the <a href='https://www.iis.sinica.edu.tw/en/index.html'>Institute of Information Science, Academia Sinica</a>, working with <a href='https://www.linkedin.com/in/li-su-a38a8a78/'>Li Su</a>, and a research collaborator at <a href='https://moises.ai/'>Moises.AI</a>, working with <a href='https://www.linkedin.com/in/filip-korzeniowski/'>Filip Korzeniowski</a>.
+My research interests are music generative AI for music adaptation (arrangement, style transfer, cover song generation) and generation (accompaniment, jamming).
 
 ## Recent News
 

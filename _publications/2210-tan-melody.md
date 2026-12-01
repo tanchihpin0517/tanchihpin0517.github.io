@@ -3,7 +3,7 @@ title: "Melody Infilling with User-Provided Structural Context"
 collection: publications
 category: conferences
 # permalink: /publication/2024-02-17-paper-title-number-4
-authors: "Chih-Pin Tan, Alvin Liu, Yi-Hsuan Yang"
+authors: "Chih-Pin Tan, Alvin WY Su, Yi-Hsuan Yang"
 date: 2022-10-01
 venue: 'Proc. International Society for Music Information Retrieval Conference
   (ISMIR)'
