@@ -1,0 +1,47 @@
+---
+layout: archive
+title: "Projects"
+permalink: /projects/
+author_profile: true
+---
+
+{% comment %}
+  Each project is a file in _projects/. Front matter:
+    title, category (a key of project_category in _config.yml), order (smaller first),
+    summary (markdown), tags (list), links (list of {label, url, icon}).
+{% endcomment %}
+
+{% assign projects = site.projects | sort: "order" %}
+
+{% for category in site.project_category %}
+  {% assign group = projects | where: "category", category[0] %}
+  {% if group.size == 0 %}{% continue %}{% endif %}
+
+  <h2>{{ category[1].title }}</h2><hr />
+
+  <div class="project-list">
+  {% for project in group %}
+    <div class="pub-item project-item">
+      <div class="pub-title">{{ project.title }}</div>
+
+      {% if project.summary %}
+        <div class="project-summary">{{ project.summary | markdownify }}</div>
+      {% endif %}
+
+      {% if project.tags %}
+        <div class="project-tags">
+          {% for tag in project.tags %}<span class="project-tag">{{ tag }}</span>{% endfor %}
+        </div>
+      {% endif %}
+
+      {% if project.links %}
+        <div class="pub-links">
+          {% for link in project.links %}
+            <a href="{{ link.url }}" class="pub-link">{% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i> {% endif %}{{ link.label }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+  </div>
+{% endfor %}

@@ -1,0 +1,37 @@
+/* ==========================================================================
+   PROJECTS PAGE
+   Cards reuse .pub-item / .pub-title / .pub-links from _publications.scss
+   ========================================================================== */
+
+.project-list {
+  margin-top: 1em;
+  margin-bottom: 2em;
+}
+
+.project-summary {
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+  color: var(--global-text-color);
+  line-height: 1.5;
+
+  p {
+    margin: 0 0 0.5em;
+  }
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-bottom: 0.3em;
+}
+
+.project-tag {
+  font-family: $sans-serif;
+  font-size: $type-size-7;
+  color: var(--global-text-color);
+  opacity: 0.8;
+  padding: 0.1em 0.6em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+}

@@ -96,6 +96,13 @@ publication_category:
   preprints:
     title: 'Under Review'
 
+# Project categories - groups on the /projects/ page, shown in this order
+project_category:
+  research:
+    title: 'Research'
+  software:
+    title: 'Software'
+
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
@@ -238,6 +245,8 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  projects:
+    output: false # listed on /projects/ only; each card links out to the project itself
 
 
 # These settings control how pages and collections are included in the site
